@@ -6,10 +6,10 @@
 [ext_resource type="Texture2D" uid="uid://dmj37yskidy41" path="res://arte/agachado.png" id="3_gj0cs"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_f8uil"]
-size = Vector2(37, 56)
+size = Vector2(48, 75)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nse13"]
-size = Vector2(36, 30)
+size = Vector2(29, 71)
 
 [node name="personaje" type="CharacterBody2D" unique_id=837623029]
 script = ExtResource("1_4e5bt")
@@ -18,7 +18,7 @@ TexturaAgachado = ExtResource("3_gj0cs")
 AlturaAgachado = 12.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1112117333]
-position = Vector2(6, -9)
+position = Vector2(5, -2.5)
 shape = SubResource("RectangleShape2D_f8uil")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1531059271]
@@ -36,7 +36,7 @@ texture = ExtResource("2_ltgau")
 [node name="Hitbox" type="Area2D" parent="." unique_id=1980344073]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=306202067]
-position = Vector2(3, -20)
+position = Vector2(6.5, -2.5)
 shape = SubResource("RectangleShape2D_nse13")
 
 [node name="ColorRect" type="ColorRect" parent="Hitbox" unique_id=1315779885]
@@ -47,4 +47,10 @@ offset_bottom = 11.0
 color = Color(1, 1, 0.39607844, 0.2627451)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=783083680]
-offset = Vector2(60, 0)
+offset = Vector2(200, -100)
+process_callback = 0
+limit_smoothed = true
+position_smoothing_enabled = true
+position_smoothing_speed = 3.0
+rotation_smoothing_enabled = true
+rotation_smoothing_speed = 1.0

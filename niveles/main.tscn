@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://cqb75hbgl502" path="res://plataforma/Plataforma.cs" id="2_36kcp"]
 [ext_resource type="PackedScene" uid="uid://b54fiaetk82d1" path="res://jugador/personaje.tscn" id="3_iu1qb"]
 [ext_resource type="PackedScene" uid="uid://bdk6ba0x5qoqj" path="res://niveles/ZonaMuerte.tscn" id="4_36kcp"]
+[ext_resource type="PackedScene" uid="uid://6as28r4b4yoq" path="res://plataforma/plataforma_movil.tscn" id="5_iu1qb"]
 
 [sub_resource type="CSharpScript" id="CSharpScript_ib2p1"]
 script/source = "using Godot;
@@ -29,54 +30,94 @@ public partial class zonaMuerte : Area2D
 [node name="Main" type="Node2D" unique_id=2053104530]
 script = SubResource("CSharpScript_ib2p1")
 
-[node name="plataforma13" parent="." unique_id=1470195473 instance=ExtResource("1_ib2p1")]
-position = Vector2(1236, 75)
-script = ExtResource("2_36kcp")
-
-[node name="plataforma9" parent="." unique_id=2047693712 instance=ExtResource("1_ib2p1")]
-position = Vector2(1492, 223)
-script = ExtResource("2_36kcp")
-
-[node name="plataforma8" parent="." unique_id=1004431417 instance=ExtResource("1_ib2p1")]
-position = Vector2(2279, 136)
-script = ExtResource("2_36kcp")
-
-[node name="plataforma6" parent="." unique_id=1313745065 instance=ExtResource("1_ib2p1")]
-position = Vector2(2338, 215)
-script = ExtResource("2_36kcp")
-Size = Vector2(800, 32)
-
-[node name="plataforma5" parent="." unique_id=871393376 instance=ExtResource("1_ib2p1")]
-position = Vector2(0, -57)
-script = ExtResource("2_36kcp")
-Size = Vector2(150, 32)
-
 [node name="plataforma4" parent="." unique_id=85207175 instance=ExtResource("1_ib2p1")]
-position = Vector2(643, 239)
+position = Vector2(1918, 213)
 script = ExtResource("2_36kcp")
-Size = Vector2(1000, 32)
+Size = Vector2(8000, 32)
 
-[node name="plataforma2" parent="." unique_id=588573220 instance=ExtResource("1_ib2p1")]
-position = Vector2(643, 165)
+[node name="plataforma11" parent="." unique_id=1601687424 instance=ExtResource("1_ib2p1")]
+position = Vector2(13414, -1000)
 script = ExtResource("2_36kcp")
-Size = Vector2(100, 60)
-Golpeable = true
+Size = Vector2(5000, 32)
 
-[node name="plataforma14" parent="." unique_id=1651756614 instance=ExtResource("1_ib2p1")]
-position = Vector2(904, 150)
+[node name="plataforma5" parent="." unique_id=616133607 instance=ExtResource("1_ib2p1")]
+position = Vector2(1641, 165)
 script = ExtResource("2_36kcp")
-Size = Vector2(100, 60)
-Golpeable = true
+Size = Vector2(100, 100)
 
-[node name="plataforma15" parent="." unique_id=1860301126 instance=ExtResource("1_ib2p1")]
-position = Vector2(1717, 136)
+[node name="plataforma5" parent="plataforma5" unique_id=872776527 instance=ExtResource("1_ib2p1")]
+position = Vector2(9609, -1228)
 script = ExtResource("2_36kcp")
-Size = Vector2(100, 60)
-Golpeable = true
+Size = Vector2(100, 100)
+
+[node name="plataforma5" parent="plataforma5/plataforma5" unique_id=155736437 instance=ExtResource("1_ib2p1")]
+position = Vector2(2275, -180)
+script = ExtResource("2_36kcp")
+Size = Vector2(100, 300)
+
+[node name="plataforma6" parent="plataforma5/plataforma5" unique_id=877424467 instance=ExtResource("1_ib2p1")]
+position = Vector2(2770, -35)
+script = ExtResource("2_36kcp")
+Size = Vector2(120, 170)
+
+[node name="plataforma6" parent="plataforma5/plataforma5/plataforma6" unique_id=106956331 instance=ExtResource("1_ib2p1")]
+position = Vector2(232, -175)
+script = ExtResource("2_36kcp")
+Size = Vector2(120, 170)
+
+[node name="plataforma6" parent="plataforma5/plataforma5/plataforma6/plataforma6" unique_id=1611184513 instance=ExtResource("1_ib2p1")]
+position = Vector2(232, -175)
+script = ExtResource("2_36kcp")
+Size = Vector2(120, 170)
+
+[node name="plataforma6" parent="plataforma5/plataforma5/plataforma6/plataforma6/plataforma6" unique_id=1755110940 instance=ExtResource("1_ib2p1")]
+position = Vector2(232, -175)
+script = ExtResource("2_36kcp")
+Size = Vector2(120, 170)
+
+[node name="plataforma6" parent="plataforma5" unique_id=1721669684 instance=ExtResource("1_ib2p1")]
+position = Vector2(9941, -1263)
+script = ExtResource("2_36kcp")
+Size = Vector2(120, 170)
+
+[node name="plataforma8" parent="plataforma5" unique_id=1274049917 instance=ExtResource("1_ib2p1")]
+position = Vector2(10590, -1265)
+script = ExtResource("2_36kcp")
+Size = Vector2(120, 170)
+
+[node name="plataforma9" parent="plataforma5" unique_id=944879926 instance=ExtResource("1_ib2p1")]
+position = Vector2(11310, -1423)
+script = ExtResource("2_36kcp")
+Size = Vector2(500, 30)
+
+[node name="plataforma6" parent="." unique_id=1324841839 instance=ExtResource("1_ib2p1")]
+position = Vector2(1973, 130)
+script = ExtResource("2_36kcp")
+Size = Vector2(120, 170)
+
+[node name="plataforma8" parent="." unique_id=627090719 instance=ExtResource("1_ib2p1")]
+position = Vector2(2562, 82)
+script = ExtResource("2_36kcp")
+Size = Vector2(120, 170)
+
+[node name="plataforma7" parent="." unique_id=858237230 instance=ExtResource("1_ib2p1")]
+position = Vector2(274, 0)
+script = ExtResource("2_36kcp")
+Size = Vector2(500, 30)
+
+[node name="plataforma9" parent="." unique_id=1896404986 instance=ExtResource("1_ib2p1")]
+position = Vector2(3342, -30)
+script = ExtResource("2_36kcp")
+Size = Vector2(500, 30)
+
+[node name="plataforma10" parent="." unique_id=884940248 instance=ExtResource("1_ib2p1")]
+position = Vector2(8152, -504)
+script = ExtResource("2_36kcp")
+Size = Vector2(500, 30)
 
 [node name="personaje" parent="." unique_id=837623029 instance=ExtResource("3_iu1qb")]
 texture_filter = 4
-position = Vector2(-18, -163)
+position = Vector2(-1909, 115)
 Speed = 270.0
 JumpVelocity = -1000.0
 Gravity = 2000.0
@@ -84,4 +125,61 @@ DashSpeed = 750.0
 DashTime = 0.2
 
 [node name="ZonaMuerte" parent="." unique_id=759584684 instance=ExtResource("4_36kcp")]
-position = Vector2(75, 444)
+position = Vector2(12701, 608)
+
+[node name="PlataformaMovil2" parent="." unique_id=841795679 instance=ExtResource("5_iu1qb")]
+position = Vector2(6586, -112)
+Size = Vector2(250, 32)
+Duracion = 1.0
+PausaExtremos = 0.1
+
+[node name="PlataformaMovil5" parent="." unique_id=1103561889 instance=ExtResource("5_iu1qb")]
+position = Vector2(9281, -578)
+Size = Vector2(250, 32)
+Desplazamiento = Vector2(200, 0)
+Duracion = 1.0
+PausaExtremos = 0.1
+
+[node name="PlataformaMovil6" parent="." unique_id=341311946 instance=ExtResource("5_iu1qb")]
+position = Vector2(8828, -396)
+Size = Vector2(250, 32)
+Duracion = 0.5
+PausaExtremos = 0.5
+
+[node name="PlataformaMovil7" parent="." unique_id=2002920654 instance=ExtResource("5_iu1qb")]
+position = Vector2(9784, -775)
+Size = Vector2(250, 32)
+
+[node name="PlataformaMovil7" parent="PlataformaMovil7" unique_id=1524549001 instance=ExtResource("5_iu1qb")]
+position = Vector2(5350, -554)
+Size = Vector2(250, 32)
+
+[node name="PlataformaMovil8" parent="PlataformaMovil7" unique_id=2079110785 instance=ExtResource("5_iu1qb")]
+position = Vector2(5746, -763)
+Size = Vector2(300, 32)
+Desplazamiento = Vector2(300, 0)
+Duracion = 1.0
+PausaExtremos = 0.001
+
+[node name="PlataformaMovil8" parent="." unique_id=1983804151 instance=ExtResource("5_iu1qb")]
+position = Vector2(10180, -984)
+Size = Vector2(300, 32)
+Desplazamiento = Vector2(300, 0)
+Duracion = 1.0
+PausaExtremos = 0.001
+
+[node name="PlataformaMovil" parent="." unique_id=1050586996 instance=ExtResource("5_iu1qb")]
+position = Vector2(6133, 70)
+Size = Vector2(250, 32)
+Duracion = 0.5
+PausaExtremos = 0.5
+
+[node name="PlataformaMovil3" parent="." unique_id=744991704 instance=ExtResource("5_iu1qb")]
+position = Vector2(7089, -309)
+Size = Vector2(250, 32)
+
+[node name="PlataformaMovil4" parent="." unique_id=569168084 instance=ExtResource("5_iu1qb")]
+position = Vector2(7485, -518)
+Size = Vector2(250, 32)
+Duracion = 1.0
+PausaExtremos = 0.001
