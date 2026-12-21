@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://qqy73qx0wyia"]
 
-[ext_resource type="Script" uid="uid://b6447g0sswy5u" path="res://proyectiles/Bala.cs" id="1_pu3jq"]
+[ext_resource type="Script" path="res://proyectiles/bala.gd" id="1_pu3jq"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_jql1f"]
 size = Vector2(16, 6)

@@ -1,12 +1,15 @@
-﻿Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio 2012
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.12.12412.261 stable
+MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Nuevo Proyecto de Juego", "Nuevo Proyecto de Juego.csproj", "{428FAD03-D1AB-49BE-A672-E38813709DDB}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
-	Debug|Any CPU = Debug|Any CPU
-	ExportDebug|Any CPU = ExportDebug|Any CPU
-	ExportRelease|Any CPU = ExportRelease|Any CPU
+		Debug|Any CPU = Debug|Any CPU
+		ExportDebug|Any CPU = ExportDebug|Any CPU
+		ExportRelease|Any CPU = ExportRelease|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
 		{428FAD03-D1AB-49BE-A672-E38813709DDB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
@@ -15,5 +18,11 @@ Global
 		{428FAD03-D1AB-49BE-A672-E38813709DDB}.ExportDebug|Any CPU.Build.0 = ExportDebug|Any CPU
 		{428FAD03-D1AB-49BE-A672-E38813709DDB}.ExportRelease|Any CPU.ActiveCfg = ExportRelease|Any CPU
 		{428FAD03-D1AB-49BE-A672-E38813709DDB}.ExportRelease|Any CPU.Build.0 = ExportRelease|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F2BA8268-D87B-457F-96A8-F8F7E801BF14}
 	EndGlobalSection
 EndGlobal

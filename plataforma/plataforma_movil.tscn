@@ -1,14 +1,14 @@
 [gd_scene format=3 uid="uid://6as28r4b4yoq"]
 
-[ext_resource type="Script" uid="uid://x3qp5ggp37gy" path="res://plataforma/PlataformaMovil.cs" id="1_8i2qi"]
+[ext_resource type="Script" path="res://plataforma/plataforma_movil.gd" id="1_8i2qi"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8i2qi"]
 size = Vector2(100, 32)
 
 [node name="PlataformaMovil" type="AnimatableBody2D" unique_id=841795679]
 script = ExtResource("1_8i2qi")
-Size = Vector2(100, 32)
-PausaExtremos = 1.0
+size = Vector2(100, 32)
+pausa_extremos = 1.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1111061749]
 position = Vector2(2.5, -1)

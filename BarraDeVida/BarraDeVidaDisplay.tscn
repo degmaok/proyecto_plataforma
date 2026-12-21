@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://dhtp188nlm5vp"]
+
+[ext_resource type="Texture2D" uid="uid://xft7u0p5i5jb" path="res://BarraDeVida/red.jpg" id="1_brcim"]
+[ext_resource type="Script" path="res://BarraDeVida/barra_de_vida.gd" id="1_tpnck"]
+
+[node name="BarraDeVidaDisplay" type="CanvasLayer" unique_id=653160669]
+script = ExtResource("1_tpnck")
+texture_progress_bar_path = NodePath("Control/TextureProgressBar")
+
+[node name="Control" type="Control" parent="." unique_id=138989771]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="Control" unique_id=828597682]
+layout_mode = 0
+offset_left = 38.000004
+offset_top = 38.0
+offset_right = 6038.0
+offset_bottom = 4038.0
+scale = Vector2(0.021540157, 0.0064676567)
+value = 100.0
+texture_progress = ExtResource("1_brcim")

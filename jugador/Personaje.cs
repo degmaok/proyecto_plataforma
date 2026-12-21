@@ -1,9 +1,12 @@
 using Godot;
+using System;
 using System.Collections.Generic;
 
 public partial class Personaje : CharacterBody2D
 {
-	[Export] public float Speed = 250f;
+    public event Action<int, int> CambioSalud;
+    public event Action Murio;
+    [Export] public float Speed = 250f;
 	[Export] public float JumpVelocity = -450f;
 	[Export] public float Gravity = 1200f;
 	[Export] public int MaxJumps = 2;
@@ -13,6 +16,8 @@ public partial class Personaje : CharacterBody2D
 	[Export] public float DashTime = 0.15f;
 	[Export] public float DashCooldown = 0.5f;
 
+	[Export] public int SaludMaxima { get; set; } = 100;
+	[Export] public int SaludActual { get; private set; }
 	[Export] public int Danio = 1;
 	[Export] public float AtaqueInicio = 0.08f;
 	[Export] public float AtaqueActivo = 0.10f;
@@ -88,6 +93,8 @@ public partial class Personaje : CharacterBody2D
 			Position = new Vector2(0, pies - (_alturaParado + AlturaAgachado) / 2f)
 		});
 		AddChild(_techo);
+		SaludActual = SaludMaxima;
+		CambioSalud?.Invoke(SaludActual, SaludMaxima);
 	}
 
 	public override void _PhysicsProcess(double delta)
@@ -310,7 +317,9 @@ public partial class Personaje : CharacterBody2D
 
 	private void Disparar()
 	{
-		if (BalaScene == null)
+		TomaDanio(10);
+        GD.Print("Disparar");
+        if (BalaScene == null)
 		{
 			GD.PrintErr("BalaScene está vacío");
 			return;
@@ -328,4 +337,29 @@ public partial class Personaje : CharacterBody2D
 		bala.GlobalPosition = GlobalPosition + new Vector2(_facing * 30, _agachado ? 6 : -4);
 		bala.Direction = _facing;
 	}
+
+    // ---------- VIDA ----------
+    public void TomaDanio(int cantidad)
+    {
+        GD.Print("TomaDanio");
+        if (cantidad <= 0 || SaludActual <= 0)
+            return;
+
+        SaludActual = Mathf.Clamp(SaludActual - cantidad, 0, SaludMaxima);
+        CambioSalud?.Invoke(SaludActual, SaludMaxima);
+
+        if (SaludActual == 0)
+        {
+            Murio?.Invoke();
+        }
+    }
+
+    public void Sanar(int cantidad)
+    {
+        if (cantidad <= 0 || SaludActual <= 0)
+            return;
+
+        SaludActual = Mathf.Clamp(SaludActual + cantidad, 0, SaludMaxima);
+        CambioSalud?.Invoke(SaludActual, SaludMaxima);
+    }
 }
