@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://dipicgvhjyve6" path="res://enemigos/humanoide/humanoide.tscn" id="1_5fcd8"]
 [ext_resource type="PackedScene" uid="uid://c72o0olo25ag2" path="res://plataforma/plataforma.tscn" id="1_ib2p1"]
+[ext_resource type="Script" uid="uid://3k08da64klmh" path="res://enemigos/patrullajeSimple.gd" id="2_la0b6"]
 [ext_resource type="PackedScene" uid="uid://b54fiaetk82d1" path="res://jugador/personaje.tscn" id="3_iu1qb"]
 [ext_resource type="PackedScene" uid="uid://bdk6ba0x5qoqj" path="res://niveles/ZonaMuerte.tscn" id="4_36kcp"]
 [ext_resource type="PackedScene" uid="uid://6as28r4b4yoq" path="res://plataforma/plataforma_movil.tscn" id="5_iu1qb"]
@@ -1182,8 +1183,8 @@ sources/0 = SubResource("TileSetAtlasSource_la0b6")
 [node name="Main" type="Node2D" unique_id=2053104530]
 
 [node name="enemigoHumanoide" parent="." unique_id=837623029 instance=ExtResource("1_5fcd8")]
-position = Vector2(-1393, 206)
-script = null
+position = Vector2(-1391, 297)
+script = ExtResource("2_la0b6")
 
 [node name="plataforma4" parent="." unique_id=85207175 instance=ExtResource("1_ib2p1")]
 position = Vector2(1918, 216)
@@ -1245,7 +1246,7 @@ position = Vector2(8152, -504)
 
 [node name="personaje" parent="." unique_id=1569541050 instance=ExtResource("3_iu1qb")]
 texture_filter = 4
-position = Vector2(-1909, 115)
+position = Vector2(-1909, 295)
 
 [node name="ZonaMuerte" parent="." unique_id=759584684 instance=ExtResource("4_36kcp")]
 position = Vector2(6941, 645)

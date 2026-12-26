@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://ci17omrajim5f" path="res://jugador/personaje.gd" id="1_lbnja"]
 [ext_resource type="PackedScene" uid="uid://qqy73qx0wyia" path="res://proyectiles/Bala.tscn" id="2_t3o8b"]
 [ext_resource type="Texture2D" uid="uid://dmj37yskidy41" path="res://arte/agachado.png" id="3_fckg1"]
-[ext_resource type="Texture2D" uid="uid://cnj6umo20u2jf" path="res://arte/qiW94K.png" id="4_m573h"]
+[ext_resource type="Texture2D" uid="uid://cshehmfxlmt5s" path="res://arte/enemigoHumanoide.png" id="4_7grfq"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_f8uil"]
 size = Vector2(48, 75)
@@ -31,7 +31,7 @@ color = Color(0.8392157, 0.03529412, 0.11764706, 0)
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2120603225]
 position = Vector2(3, -10)
 scale = Vector2(0.34343436, 0.36241612)
-texture = ExtResource("4_m573h")
+texture = ExtResource("4_7grfq")
 
 [node name="Hitbox" type="Area2D" parent="." unique_id=1980344073]
 
@@ -40,8 +40,15 @@ position = Vector2(6.5, -2.5)
 shape = SubResource("RectangleShape2D_nse13")
 
 [node name="ColorRect" type="ColorRect" parent="Hitbox" unique_id=1315779885]
+visible = false
 offset_left = 4.0
 offset_top = -26.0
 offset_right = 47.0
 offset_bottom = 11.0
 color = Color(1, 1, 0.39607844, 0.2627451)
+
+[node name="RayCastDerecha" type="RayCast2D" parent="." unique_id=298351811]
+target_position = Vector2(46, 0)
+
+[node name="RayCastIzquierda" type="RayCast2D" parent="." unique_id=143619420]
+target_position = Vector2(-55, 0)
