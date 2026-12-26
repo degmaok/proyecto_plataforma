@@ -49,6 +49,7 @@ color = Color(1, 1, 0.39607844, 0.2627451)
 [node name="Camera2D" type="Camera2D" parent="." unique_id=783083680]
 offset = Vector2(200, -100)
 process_callback = 0
+limit_bottom = 521
 limit_smoothed = true
 position_smoothing_enabled = true
 position_smoothing_speed = 3.0

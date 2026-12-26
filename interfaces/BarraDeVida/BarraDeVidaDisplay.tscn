@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dhtp188nlm5vp"]
 
-[ext_resource type="Texture2D" uid="uid://xft7u0p5i5jb" path="res://BarraDeVida/red.jpg" id="1_brcim"]
-[ext_resource type="Script" path="res://BarraDeVida/barra_de_vida.gd" id="1_tpnck"]
+[ext_resource type="Texture2D" uid="uid://xft7u0p5i5jb" path="res://interfaces/BarraDeVida/red.jpg" id="1_brcim"]
+[ext_resource type="Script" uid="uid://ck4k778ol3kv3" path="res://interfaces/BarraDeVida/barra_de_vida.gd" id="1_tpnck"]
 
 [node name="BarraDeVidaDisplay" type="CanvasLayer" unique_id=653160669]
 script = ExtResource("1_tpnck")

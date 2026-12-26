@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://dipicgvhjyve6"]
+
+[ext_resource type="Script" uid="uid://ci17omrajim5f" path="res://jugador/personaje.gd" id="1_lbnja"]
+[ext_resource type="PackedScene" uid="uid://qqy73qx0wyia" path="res://proyectiles/Bala.tscn" id="2_t3o8b"]
+[ext_resource type="Texture2D" uid="uid://dmj37yskidy41" path="res://arte/agachado.png" id="3_fckg1"]
+[ext_resource type="Texture2D" uid="uid://cnj6umo20u2jf" path="res://arte/qiW94K.png" id="4_m573h"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_f8uil"]
+size = Vector2(48, 75)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nse13"]
+size = Vector2(29, 71)
+
+[node name="personaje" type="CharacterBody2D" unique_id=837623029]
+script = ExtResource("1_lbnja")
+bala_scene = ExtResource("2_t3o8b")
+textura_agachado = ExtResource("3_fckg1")
+altura_agachado = 12.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1112117333]
+position = Vector2(5, -2.5)
+shape = SubResource("RectangleShape2D_f8uil")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1531059271]
+offset_left = -14.0
+offset_top = -33.0
+offset_right = 19.0
+offset_bottom = 21.0
+color = Color(0.8392157, 0.03529412, 0.11764706, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2120603225]
+position = Vector2(3, -10)
+scale = Vector2(0.34343436, 0.36241612)
+texture = ExtResource("4_m573h")
+
+[node name="Hitbox" type="Area2D" parent="." unique_id=1980344073]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=306202067]
+position = Vector2(6.5, -2.5)
+shape = SubResource("RectangleShape2D_nse13")
+
+[node name="ColorRect" type="ColorRect" parent="Hitbox" unique_id=1315779885]
+offset_left = 4.0
+offset_top = -26.0
+offset_right = 47.0
+offset_bottom = 11.0
+color = Color(1, 1, 0.39607844, 0.2627451)

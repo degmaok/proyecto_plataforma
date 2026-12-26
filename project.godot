@@ -24,6 +24,14 @@ window/stretch/aspect="expand"
 
 project/assembly_name="Nuevo Proyecto de Juego"
 
+[file_customization]
+
+folder_colors={
+"res://enemigos/": "red",
+"res://jugador/": "green",
+"res://niveles/": "blue"
+}
+
 [input]
 
 move_left={

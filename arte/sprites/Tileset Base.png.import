@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://xft7u0p5i5jb"
-path="res://.godot/imported/red.jpg-914b05222b12dc33e9627bdda58c5e83.ctex"
+uid="uid://v37fng7pqm2e"
+path="res://.godot/imported/Tileset Base.png-3e232bdbbb08f09b374bac3acdad0f5f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://BarraDeVida/red.jpg"
-dest_files=["res://.godot/imported/red.jpg-914b05222b12dc33e9627bdda58c5e83.ctex"]
+source_file="res://arte/sprites/Tileset Base.png"
+dest_files=["res://.godot/imported/Tileset Base.png-3e232bdbbb08f09b374bac3acdad0f5f.ctex"]
 
 [params]
 
