@@ -56,7 +56,7 @@ var _fondo_parado: float
 
 # Reaparición
 var punto_reaparicion: Vector2
-var _esta_muerto: bool = false # Bloquea interacciones extra mientras cae
+var _esta_muerto: bool = false
 
 var is_dashing: bool:
 	get:
@@ -283,8 +283,6 @@ func _golpear(objetivo: Node) -> void:
 # ---------- DISPARO ----------
 
 func _disparar() -> void:
-	toma_danio(10)
-	print("Disparar")
 	if bala_scene == null:
 		push_error("bala_scene está vacío")
 		return
@@ -304,7 +302,6 @@ func _disparar() -> void:
 # ---------- VIDA ----------
 
 func toma_danio(cantidad: int) -> void:
-	print("TomaDanio")
 	if cantidad <= 0 or salud_actual <= 0:
 		return
 
@@ -313,6 +310,7 @@ func toma_danio(cantidad: int) -> void:
 
 	if salud_actual == 0:
 		murio.emit()
+		reaparecer()
 
 
 func sanar(cantidad: int) -> void:

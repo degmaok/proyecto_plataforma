@@ -38,7 +38,6 @@ func _exit_tree() -> void:
 
 
 func _en_cambio_salud(salud_actual: int, salud_maxima: int) -> void:
-	print("EnCambioSalud: %d/%d" % [salud_actual, salud_maxima])
 	_barra_de_vida.min_value = 0
 	_barra_de_vida.max_value = salud_maxima
 	_barra_de_vida.value = salud_actual
