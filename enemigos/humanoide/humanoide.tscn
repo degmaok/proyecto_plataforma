@@ -52,4 +52,4 @@ scale = Vector2(10.24, 1)
 target_position = Vector2(46, 0)
 
 [node name="RayCastIzquierda" type="RayCast2D" parent="." unique_id=143619420]
-target_position = Vector2(-343, 0)
+target_position = Vector2(-449, -1)
