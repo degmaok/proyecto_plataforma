@@ -14,24 +14,15 @@ func flip_sprite(direction):
 	elif direction < 0:
 		animated_sprite.flip_h = true
 
+#PARA QUE ANDE BIEN LOS RAYCASTS TIENEN QUE SER CORTITOS
 func _process(delta: float) -> void:
 	if ray_cast_derecha.is_colliding():
 		flip_sprite(1)
-		var target = ray_cast_derecha.get_collider()
-		if target is Personaje:
-			velocidad = 300
-			if direccion == -1:
-				direccion = 1
-		else:
-			direccion = -1
+		if direccion == -1:
+			direccion = 1
 	if ray_cast_izquierda.is_colliding():
 		flip_sprite(-1)
-		var target = ray_cast_izquierda.get_collider()
-		if target is Personaje:
-			velocidad = 300
-			if direccion == 1:
-				direccion = -1
-		else:
-			direccion = 1
+		if direccion == 1:
+			direccion = -1
 		
 	position.x += direccion * velocidad * delta

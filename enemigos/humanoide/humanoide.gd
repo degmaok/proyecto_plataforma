@@ -1,54 +1,37 @@
-class_name Humanoide
-extends CharacterBody2D
+extends Node2D
 
-@export var speed: float = 150.0
-@export var gravity: float = 1200.0
+var velocidad = 60
 
-@export var salud_maxima: int = 10
-@export var salud_actual: int
-@export var danio: int = 5
-@export var ataque_inicio: float = 0.08
-@export var ataque_activo: float = 0.10
-@export var ataque_recuperacion: float = 0.15
-@export var ataque_cooldown: float = 0.10
-@export var ataque_movimiento: float = 0.3
-@export var hitbox_offset: float = 30.0
+var direccion = 1
 
-var _facing: float = 1.0
-var _esta_muerto: bool = false
+@onready var ray_cast_derecha = $RayCastDerecha
+@onready var ray_cast_izquierda = $RayCastIzquierda
+@onready var animated_sprite = $Sprite2D
 
-enum Fase { NINGUNA, INICIO, ACTIVA, RECUPERACION }
+func flip_sprite(direction):
+	if direction > 0:
+		animated_sprite.flip_h = false
+	elif direction < 0:
+		animated_sprite.flip_h = true
 
-var _hitbox: Area2D
-var _fase: Fase = Fase.NINGUNA
-var _fase_timer: float = 0.0
-var _ataque_cooldown_timer: float = 0.0
-var _golpeados: Array[Node] = []
-
-
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
-
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	pass
-
-
-func _physics_process(delta: float) -> void:
-	# ToDo: animacion muerte, reemplazar este código
-	if _esta_muerto:
-		var dead_velocity: Vector2 = velocity
-		dead_velocity.y += gravity * delta
-		velocity = dead_velocity
-		move_and_slide()
-		return
-
-	var vel: Vector2 = velocity
-	_ataque_cooldown_timer -= delta
-
-
-
-	velocity = vel
-	move_and_slide()
+	if ray_cast_derecha.is_colliding():
+		flip_sprite(1)
+		var target = ray_cast_derecha.get_collider()
+		if target is Personaje:
+			velocidad = 300
+			if direccion == -1:
+				direccion = 1
+		else:
+			direccion = -1
+	if ray_cast_izquierda.is_colliding():
+		flip_sprite(-1)
+		var target = ray_cast_izquierda.get_collider()
+		if target is Personaje:
+			velocidad = 300
+			if direccion == 1:
+				direccion = -1
+		else:
+			direccion = 1
+		
+	position.x += direccion * velocidad * delta
